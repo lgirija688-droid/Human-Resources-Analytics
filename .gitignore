@@ -1,0 +1,12 @@
+# Python environments and generated cache
+venv/
+**/__pycache__/
+*.py[cod]
+
+# Employee-level HR data must not be published
+Employee_Analysis/dataset/*.csv
+
+# Local generated artifacts
+*.log
+.DS_Store
+Thumbs.db
