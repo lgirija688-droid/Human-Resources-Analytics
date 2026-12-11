@@ -1,0 +1,8 @@
+KPI,Value,Formula
+Total Employees,15.0,COUNT(All Employee Records)
+Employees Left,2.0,COUNT(Leave or Not = 1)
+Employees Stayed,13.0,COUNT(Leave or Not = 0)
+Attrition Rate,13.33,(Employees Left / Total Employees) x 100
+Retention Rate,86.67,(Employees Stayed / Total Employees) x 100
+Average Age,32.87,SUM(Age) / COUNT(Age)
+Average Experience,2.73,SUM(Experience in Current Domain) / COUNT(Experience in Current Domain)
